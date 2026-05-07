@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+dist/
+__pycache__/
+*.spec
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config (user-specific)
+.catia_airfoil_config
+
+# Old versions (keep only V1.52+)
+CATIA翼型导入.exe
+CATIA翼型导入V1.*.exe
+# But keep V1.52/V1.53:
+!CATIA_AirfoilImport_V1.52.exe
+!CATIA_AirfoilImport_V1.53.exe
